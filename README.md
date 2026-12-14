@@ -10,11 +10,25 @@ Currently working as an **Expert Software Engineer at Intesa Sanpaolo**, I focus
 
 My public projects complement enterprise work that cannot be shared publicly. They focus on concrete engineering concerns such as architectural boundaries, API contracts, integration and failure semantics, maintainability, accessibility, testing, documentation, CI/CD, and explicit technical trade-offs.
 
+I also develop and maintain **open-source Java and TypeScript libraries published on Maven Central and npm**, with an emphasis on reusable engineering abstractions, API governance, automated verification, and reliable software distribution.
+
 ## Engineering Focus
 
-**Software Architecture & Technical Governance** · **Enterprise & Financial Systems** · **Legacy Modernization** · **Java & Spring** · **TypeScript & Frontend Architecture** · **Modular Monoliths** · **Event-Driven Systems** · **Backend for Frontend** · **API Design** · **Accessibility & Performance** · **Testing & CI/CD**
+**Software Architecture & Technical Governance** · **Enterprise & Financial Systems** · **Legacy Modernization** · **Java & Spring** · **TypeScript & Frontend Architecture** · **Architecture Testing** · **Library Engineering** · **Modular Monoliths** · **Event-Driven Systems** · **Backend for Frontend** · **API Design** · **Accessibility & Performance** · **Testing & CI/CD**
 
 ## Signature Engineering Work
+
+### [Enterprise Architecture Rules](https://github.com/DanieleMasone/enterprise-architecture-rules) — Architecture Testing & Technical Governance
+
+Published **open-source Java library built on ArchUnit**, providing reusable and composable policies for architecture governance across enterprise applications.
+
+The library addresses strict package presence, forbidden dependencies, scoped dependency allowlists, layer directions, module boundaries, domain independence, and cycle detection. It helps identify stale package selectors and enforce architectural constraints through native ArchUnit rules rather than relying on conventions alone.
+
+Its engineering pipeline includes Java 21 and 25 compatibility verification, isolated Maven consumer testing, JaCoCo coverage, CodeQL analysis, generated documentation, signed artifacts, and a controlled Maven Central release workflow.
+
+[Repository](https://github.com/DanieleMasone/enterprise-architecture-rules) · [Maven Central](https://central.sonatype.com/artifact/io.github.danielemasone/enterprise-architecture-rules) · [Live documentation](https://danielemasone.github.io/enterprise-architecture-rules/) · [User Guide](https://danielemasone.github.io/enterprise-architecture-rules/user-guide/) · [Javadoc](https://danielemasone.github.io/enterprise-architecture-rules/javadoc/)
+
+---
 
 ### [Spring Modulith Order Platform](https://github.com/DanieleMasone/spring-modulith-order-platform) — Modular Architecture & Governance
 
@@ -76,20 +90,20 @@ It targets enterprise and legacy-friendly environments where introducing a full 
 
 ## Complete Public Engineering Portfolio
 
-The projects below cover backend architecture, enterprise frontend engineering, reusable libraries, performance, accessibility, product-oriented interfaces, documentation, and software delivery.
+The projects below cover backend architecture, enterprise frontend engineering, reusable open-source libraries, performance, accessibility, product-oriented interfaces, documentation, and software delivery.
 
 <details>
 <summary><strong>Backend & Architecture — 5 projects</strong></summary>
 
 <br>
 
-| Project                            | Engineering focus                                                                                                     | Links                                                                                                                                             |
-| ---------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Spring Modulith Order Platform** | Spring Modulith, explicit module boundaries, ports-and-adapters, domain events, OpenAPI-first, PostgreSQL             | [Repo](https://github.com/DanieleMasone/spring-modulith-order-platform) · [Live](https://danielemasone.github.io/spring-modulith-order-platform/) |
-| **Modular Monolith E-commerce**    | Maven multi-module modular monolith, ArchUnit boundaries, CQRS-light, Redis, internal events, idempotent orders, ADRs | [Repo](https://github.com/DanieleMasone/modular-monolith-ecommerce) · [Live](https://danielemasone.github.io/modular-monolith-ecommerce/)         |
-| **Identity Service API**           | OpenAPI-first APIs, v1/v2 contract evolution, MapStruct, PostgreSQL/Flyway, RFC 7807, Testcontainers                  | [Repo](https://github.com/DanieleMasone/identity-service) · [Live](https://danielemasone.github.io/identity-service/)                             |
-| **Order Events Service**           | Kafka, at-least-once delivery, atomic idempotency, retries, DLT, PostgreSQL, failure semantics                        | [Repo](https://github.com/DanieleMasone/order-events-service) · [Live](https://danielemasone.github.io/order-events-service/)                     |
-| **React BFF Gateway**              | BFF pattern, JWT security, WebClient aggregation, Resilience4j, stable frontend contracts                             | [Repo](https://github.com/DanieleMasone/react-bff-gateway) · [Live](https://danielemasone.github.io/react-bff-gateway/)                           |
+| Project | Engineering focus | Links |
+| --- | --- | --- |
+| **Spring Modulith Order Platform** | Spring Modulith, explicit module boundaries, ports-and-adapters, domain events, OpenAPI-first, PostgreSQL | [Repo](https://github.com/DanieleMasone/spring-modulith-order-platform) · [Live](https://danielemasone.github.io/spring-modulith-order-platform/) |
+| **Modular Monolith E-commerce** | Maven multi-module modular monolith, ArchUnit boundaries, CQRS-light, Redis, internal events, idempotent orders, ADRs | [Repo](https://github.com/DanieleMasone/modular-monolith-ecommerce) · [Live](https://danielemasone.github.io/modular-monolith-ecommerce/) |
+| **Identity Service API** | OpenAPI-first APIs, v1/v2 contract evolution, MapStruct, PostgreSQL/Flyway, RFC 7807, Testcontainers | [Repo](https://github.com/DanieleMasone/identity-service) · [Live](https://danielemasone.github.io/identity-service/) |
+| **Order Events Service** | Kafka, at-least-once delivery, atomic idempotency, retries, DLT, PostgreSQL, failure semantics | [Repo](https://github.com/DanieleMasone/order-events-service) · [Live](https://danielemasone.github.io/order-events-service/) |
+| **React BFF Gateway** | BFF pattern, JWT security, WebClient aggregation, Resilience4j, stable frontend contracts | [Repo](https://github.com/DanieleMasone/react-bff-gateway) · [Live](https://danielemasone.github.io/react-bff-gateway/) |
 
 </details>
 
@@ -98,25 +112,26 @@ The projects below cover backend architecture, enterprise frontend engineering, 
 
 <br>
 
-| Project                                  | Engineering focus                                                                                                                                          | Links                                                                                                                                   |
-| ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **Enterprise Data Workbench**            | Local-first architecture, shared domain state, optimistic operations, IndexedDB, synchronization and conflict reconciliation                               | [Repo](https://github.com/DanieleMasone/enterprise-data-workbench) · [Live](https://danielemasone.github.io/enterprise-data-workbench/) |
-| **Frontend Performance Engineering Lab** | Controlled slow/optimized comparison, React Profiler, Browser Performance API, virtualization, memoization, lazy loading, deterministic benchmark protocol | [Repo](https://github.com/DanieleMasone/frontend-performance-lab) · [Live](https://danielemasone.github.io/frontend-performance-lab/)   |
-| **Enterprise UX Motion Lab**             | Functional enterprise micro-interactions, governed motion tokens, reduced-motion policy, dense risk-operations UX, accessibility                           | [Repo](https://github.com/DanieleMasone/enterprise-ux-motion-lab) · [Live](https://danielemasone.github.io/enterprise-ux-motion-lab/)   |
-| **SaaS Analytics Dashboard**             | Next.js App Router, typed product data, TanStack Query, route states, accessible analytics, responsive management UX                                       | [Repo](https://github.com/DanieleMasone/saas-analytics-dashboard) · [Live](https://danielemasone.github.io/saas-analytics-dashboard/)   |
-| **Headless Commerce**                    | Next.js static architecture, strict TypeScript, accessible cart interaction, state persistence, static deployment constraints                              | [Repo](https://github.com/DanieleMasone/headless-commerce) · [Live](https://danielemasone.github.io/headless-commerce/)                 |
+| Project | Engineering focus | Links |
+| --- | --- | --- |
+| **Enterprise Data Workbench** | Local-first architecture, shared domain state, optimistic operations, IndexedDB, synchronization and conflict reconciliation | [Repo](https://github.com/DanieleMasone/enterprise-data-workbench) · [Live](https://danielemasone.github.io/enterprise-data-workbench/) |
+| **Frontend Performance Engineering Lab** | Controlled slow/optimized comparison, React Profiler, Browser Performance API, virtualization, memoization, lazy loading, deterministic benchmark protocol | [Repo](https://github.com/DanieleMasone/frontend-performance-lab) · [Live](https://danielemasone.github.io/frontend-performance-lab/) |
+| **Enterprise UX Motion Lab** | Functional enterprise micro-interactions, governed motion tokens, reduced-motion policy, dense risk-operations UX, accessibility | [Repo](https://github.com/DanieleMasone/enterprise-ux-motion-lab) · [Live](https://danielemasone.github.io/enterprise-ux-motion-lab/) |
+| **SaaS Analytics Dashboard** | Next.js App Router, typed product data, TanStack Query, route states, accessible analytics, responsive management UX | [Repo](https://github.com/DanieleMasone/saas-analytics-dashboard) · [Live](https://danielemasone.github.io/saas-analytics-dashboard/) |
+| **Headless Commerce** | Next.js static architecture, strict TypeScript, accessible cart interaction, state persistence, static deployment constraints | [Repo](https://github.com/DanieleMasone/headless-commerce) · [Live](https://danielemasone.github.io/headless-commerce/) |
 
 </details>
 
 <details>
-<summary><strong>Published TypeScript Libraries — 2 projects</strong></summary>
+<summary><strong>Published Open Source Libraries — 3 projects</strong></summary>
 
 <br>
 
-| Project                 | Engineering focus                                                                                                          | Links                                                                                                                                                                                  |
-| ----------------------- | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Project | Engineering focus | Links |
+| --- | --- | --- |
+| **Enterprise Architecture Rules** | Java, ArchUnit, strict package presence, dependency policies, layer and module boundaries, domain independence, cycle detection, signed Maven Central distribution | [Repo](https://github.com/DanieleMasone/enterprise-architecture-rules) · [Maven Central](https://central.sonatype.com/artifact/io.github.danielemasone/enterprise-architecture-rules) · [Live](https://danielemasone.github.io/enterprise-architecture-rules/) |
 | **UI Headless Runtime** | Framework-agnostic accessible UI controllers, zero runtime dependencies, focus/keyboard/overlay management, API governance | [Repo](https://github.com/DanieleMasone/ui-headless-runtime) · [npm](https://www.npmjs.com/package/ui-headless-runtime) · [Live](https://danielemasone.github.io/ui-headless-runtime/) |
-| **Form Schema Runtime** | Declarative schema-driven forms, typed APIs, validation, accessibility, safe DOM rendering, framework interoperability     | [Repo](https://github.com/DanieleMasone/form-schema-runtime) · [npm](https://www.npmjs.com/package/form-schema-runtime) · [Live](https://danielemasone.github.io/form-schema-runtime/) |
+| **Form Schema Runtime** | Declarative schema-driven forms, typed APIs, validation, accessibility, safe DOM rendering, framework interoperability | [Repo](https://github.com/DanieleMasone/form-schema-runtime) · [npm](https://www.npmjs.com/package/form-schema-runtime) · [Live](https://danielemasone.github.io/form-schema-runtime/) |
 
 </details>
 
@@ -125,8 +140,8 @@ The projects below cover backend architecture, enterprise frontend engineering, 
 
 <br>
 
-| Project                                  | Engineering focus                                                                                                                                                      | Links                                                                                                                      |
-| ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Project | Engineering focus | Links |
+| --- | --- | --- |
 | **Daniele Masone Portfolio & Online CV** | React/Vite architecture, internationalization, route-level SEO, accessibility, automated testing, Playwright, coverage, generated documentation and GitHub Pages CI/CD | [Repo](https://github.com/DanieleMasone/ingdanielemasone) · [Portfolio](https://danielemasone.github.io/ingdanielemasone/) |
 
 </details>
@@ -136,6 +151,8 @@ The projects below cover backend architecture, enterprise frontend engineering, 
 I prefer architecture that is **explicit, testable, and proportionate to the problem**.
 
 Across these projects that means using module boundaries instead of architecture by convention, realistic databases instead of replacing integration behavior with in-memory substitutes, explicit delivery and failure semantics instead of claiming exactly-once behavior, contract-first APIs where they add value, minimal dependencies where abstractions would otherwise add noise, and automated documentation and quality gates that remain aligned with the code.
+
+For published libraries, this approach also means deliberate public API design, consumer-oriented verification, documented compatibility, controlled release workflows, and reliable artifact distribution through established package registries.
 
 The goal is not to maximize the number of technologies in a repository. It is to make **technical decisions, constraints, and trade-offs inspectable**.
 
